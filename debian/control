@@ -1,0 +1,12 @@
+Source: ros-foobar-qwer
+Section: misc
+Priority: optional
+Maintainer: "Logan, Scott K." <logans@cottsay.net>
+Build-Depends: debhelper (>= 9.0.0), cmake, ros-foobar-ros-workspace
+Homepage: https://index.ros.org/p/qwer/#foobar
+Standards-Version: 3.9.2
+
+Package: ros-foobar-qwer
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-foobar-ros-workspace
+Description: The qwer package
